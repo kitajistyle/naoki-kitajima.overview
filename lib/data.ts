@@ -3,6 +3,7 @@ import type { Locale } from '../app/[lang]/dictionaries'
 import worksData from '../data/works.json'
 import profileData from '../data/profile.json'
 import privacyData from '../data/privacy.json'
+import glimwordData from '../data/glimword/lp.json'
 import fs from 'fs'
 import path from 'path'
 import matter from 'gray-matter'
@@ -68,6 +69,28 @@ export const getPrivacyPolicy = (locale: Locale): PrivacyPolicy => ({
   updated: privacyData.updated,
   contact: privacyData.contact,
   ...privacyData[locale],
+})
+
+export type GlimwordLp = (typeof glimwordData)['en'] & {
+  appStoreUrl: string
+  contact: string
+  eulaUrl: string
+}
+
+export const getGlimwordLp = (locale: Locale): GlimwordLp => ({
+  appStoreUrl: glimwordData.appStoreUrl,
+  contact: glimwordData.contact,
+  eulaUrl: glimwordData.eulaUrl,
+  ...glimwordData[locale],
+})
+
+export type GlimwordLegalDoc = 'privacy' | 'terms'
+
+// Markdown lives in data/glimword/<doc>.<locale>.md (copied from the glimword
+// repo's docs/legal). Rendered at build time — these pages are static.
+export const getGlimwordLegalHtml = cache((locale: Locale, doc: GlimwordLegalDoc): string => {
+  const fullPath = path.join(process.cwd(), 'data/glimword', `${doc}.${locale}.md`)
+  return marked.parse(fs.readFileSync(fullPath, 'utf8')) as string
 })
 
 export type BodyBlock =

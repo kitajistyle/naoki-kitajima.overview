@@ -1,0 +1,133 @@
+{
+  "appStoreUrl": "",
+  "contact": "contact@kitajistyle.com",
+  "eulaUrl": "https://www.apple.com/legal/internet-services/itunes/dev/stdeula/",
+  "en": {
+    "tagline": "Learn English words from your Home Screen and Lock Screen widgets.",
+    "lead": "Glimword puts a new English word on your widgets throughout the day. Every glance at your iPhone becomes a quick review — no need to open an app or set aside study time.",
+    "comingSoon": "Coming soon to the App Store",
+    "featuresHeading": "Features",
+    "features": [
+      {
+        "title": "Words on your widgets",
+        "body": "Home Screen, Lock Screen, and StandBy widgets show a word with its part of speech, meaning, and example sentence, switching at the interval you choose."
+      },
+      {
+        "title": "Record right from the widget",
+        "body": "Tap “Got it” or “Not yet” on the widget without opening the app. Words you have learned step aside so new ones come up."
+      },
+      {
+        "title": "Pronunciation and word details",
+        "body": "Hear each word in an American or British voice, and check its pronunciation, examples, translations, and study history."
+      },
+      {
+        "title": "Quick quizzes",
+        "body": "Four-choice quizzes in English → meaning or meaning → English, drawn from your deck, unlearned words, tricky words, or words you might be forgetting."
+      },
+      {
+        "title": "Your own word decks",
+        "body": "Create decks with the words you want to learn, with autocomplete to fill in meanings and examples."
+      },
+      {
+        "title": "Make the widget yours",
+        "body": "Pick a theme color, choose which details to show, hide meanings for self-testing, and keep Glim, your bookmark buddy, in the corner."
+      },
+      {
+        "title": "Progress and streaks",
+        "body": "See today’s count, your learning streak, and how many words you have learned. Study data syncs across your Apple devices via iCloud."
+      }
+    ],
+    "proHeading": "Glimword Pro",
+    "proLead": "Glimword Pro is an optional subscription that unlocks everything in Glimword.",
+    "proFeatures": [
+      "Detailed statistics: daily and weekly charts, a study calendar, and progress for each deck",
+      "Advanced analysis: tricky-word ranking, retention by part of speech, and words you might be forgetting",
+      "Unlimited quizzes",
+      "Unlimited custom word decks",
+      "All six theme colors",
+      "Alternate app icons"
+    ],
+    "plans": [
+      { "name": "Monthly", "price": "¥480 / month", "note": "" },
+      { "name": "Yearly", "price": "¥2,400 / year", "note": "Includes a 7-day free trial" }
+    ],
+    "priceNote": "Prices include tax. The price shown on the purchase screen in the app prevails.",
+    "subscriptionTerms": [
+      "The 7-day free trial is available on the yearly plan only. Unless you cancel at least 24 hours before the trial ends, your Apple Account is charged ¥2,400 for the first year when the trial ends.",
+      "Payment is charged to your Apple Account at confirmation of purchase.",
+      "Subscriptions renew automatically unless auto-renew is turned off at least 24 hours before the end of the current period. Your account is charged for renewal within 24 hours before the end of the current period.",
+      "To cancel, open Settings on your iPhone → [your name] → Subscriptions → Glimword, and tap Cancel Subscription. You can cancel at any time; Pro stays available until the end of the current period. Deleting the app does not cancel your subscription.",
+      "To restore a purchase on a new device, use “Restore Purchases” in the app’s Settings."
+    ],
+    "supportHeading": "Support",
+    "supportBody": "For questions, feedback, or problems with the app or your subscription, email us at:",
+    "legalHeading": "Legal",
+    "privacyLabel": "Privacy Policy",
+    "termsLabel": "Terms of Service",
+    "eulaLabel": "Apple Standard EULA"
+  },
+  "ja": {
+    "tagline": "ホーム画面・ロック画面のウィジェットで英単語を覚えるアプリ。",
+    "lead": "Glimword は、ウィジェットに英単語を一日中届けます。iPhone を見るたびに、ちらっと復習。アプリを開いたり、勉強の時間をつくったりしなくても、単語が自然と目に入ります。",
+    "comingSoon": "App Store で近日公開",
+    "featuresHeading": "主な機能",
+    "features": [
+      {
+        "title": "ウィジェットに英単語",
+        "body": "ホーム画面・ロック画面・StandBy のウィジェットに、単語・品詞・意味・例文を表示。好きな間隔で自動的に切り替わります。"
+      },
+      {
+        "title": "ウィジェットからそのまま記録",
+        "body": "アプリを開かずに、ウィジェットの「覚えた」「まだ」で記録できます。覚えた単語は表示から外れ、新しい単語が出てきます。"
+      },
+      {
+        "title": "発音と単語の詳細",
+        "body": "米音・英音の切り替えに対応した発音再生。発音記号・例文・和訳・学習履歴もすぐに確認できます。"
+      },
+      {
+        "title": "4択テスト",
+        "body": "「英語 → 意味」「意味 → 英語」の2形式。単語帳・未習得・苦手な単語・忘れそうな単語から出題します。"
+      },
+      {
+        "title": "自作の単語帳",
+        "body": "覚えたい単語を集めて、自分だけの単語帳をつくれます。意味や例文は自動補完で入力できます。"
+      },
+      {
+        "title": "ウィジェットを自分好みに",
+        "body": "テーマ色、表示する項目、意味を隠す設定、しおりの相棒「Glim」の表示を選べます。"
+      },
+      {
+        "title": "進捗と連続学習",
+        "body": "今日の学習数・連続学習日数・覚えた単語数をひと目で確認。学習データは iCloud で Apple 端末間を同期します。"
+      }
+    ],
+    "proHeading": "Glimword Pro",
+    "proLead": "Glimword Pro は、Glimword のすべての機能を使えるようにするサブスクリプションです。",
+    "proFeatures": [
+      "詳細統計: 日別・週別のグラフ、学習カレンダー、単語帳ごとの進捗",
+      "高度な分析: 苦手単語ランキング、品詞別の定着率、忘れそうな単語の予測",
+      "テストを回数無制限で",
+      "自作の単語帳を冊数無制限で",
+      "テーマ色 6 色すべて",
+      "アプリアイコンの変更"
+    ],
+    "plans": [
+      { "name": "月額プラン", "price": "¥480 / 月", "note": "" },
+      { "name": "年額プラン", "price": "¥2,400 / 年", "note": "7日間の無料トライアル付き" }
+    ],
+    "priceNote": "価格は税込です。購入手続き画面に表示される価格が優先されます。",
+    "subscriptionTerms": [
+      "7日間の無料トライアルは年額プランのみです。トライアル終了の24時間前までに解約しない場合、トライアル終了時に Apple アカウントへ初年度分の ¥2,400 が請求されます。",
+      "料金は購入の確定時に Apple アカウントに請求されます。",
+      "サブスクリプションは自動更新です。現在の期間が終わる24時間前までに自動更新をオフにしない限り自動的に更新され、期間終了前の24時間以内に更新分の料金が請求されます。",
+      "解約は、iPhone の「設定」→［ユーザー名］→「サブスクリプション」→「Glimword」から「サブスクリプションをキャンセルする」を選んでください。解約はいつでもでき、現在の期間の終わりまで Pro を使えます。アプリを削除しても解約にはなりません。",
+      "機種変更などで購入を引き継ぐときは、アプリの「設定」にある「購入の復元」を使ってください。"
+    ],
+    "supportHeading": "お問い合わせ",
+    "supportBody": "アプリやサブスクリプションについてのご質問・ご意見・不具合のご連絡は、こちらのメールアドレスまでお送りください。",
+    "legalHeading": "規約・ポリシー",
+    "privacyLabel": "プライバシーポリシー",
+    "termsLabel": "利用規約",
+    "eulaLabel": "Apple 標準使用許諾契約（EULA）"
+  }
+}

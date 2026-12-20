@@ -55,6 +55,26 @@
     }
   },
   {
+    "slug": "glimword",
+    "tags": [
+      "Swift",
+      "SwiftUI",
+      "WidgetKit",
+      "iOS"
+    ],
+    "embed": false,
+    "comingSoon": true,
+    "links": [],
+    "en": {
+      "title": "Glimword",
+      "description": "An iOS app for learning English words from your Home Screen and Lock Screen widgets. A new word, with its meaning and an example sentence, appears throughout the day, and you can mark it “Got it” or “Not yet” right on the widget. Coming soon to the App Store."
+    },
+    "ja": {
+      "title": "Glimword",
+      "description": "ホーム画面・ロック画面のウィジェットで英単語を覚える iOS アプリ。単語・意味・例文が一日を通して切り替わり、ウィジェットの「覚えた」「まだ」でそのまま記録できる。App Store で近日公開。"
+    }
+  },
+  {
     "slug": "kanpai",
     "tags": [
       "React Native",

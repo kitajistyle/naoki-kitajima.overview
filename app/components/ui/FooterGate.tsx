@@ -3,8 +3,8 @@
 import { usePathname } from 'next/navigation'
 
 // Work detail pages (/[lang]/works/[slug]) fill the viewport with the work itself,
-// so the site footer is left out there.
-const WORK_DETAIL_PATH = /^\/[^/]+\/works\/[^/]+\/?$/
+// so the site footer is left out there. Glimword is a regular page (works/glimword).
+const WORK_DETAIL_PATH = /^\/[^/]+\/works\/(?!glimword\/?$)[^/]+\/?$/
 
 export function FooterGate({ children }: { children: React.ReactNode }) {
   const pathname = usePathname()

@@ -10,7 +10,8 @@ import { ViewMoreLink } from '../../../../components/ui/ViewMoreLink'
 const siteUrl = process.env.NEXT_PUBLIC_SITE_URL ?? 'https://kitajistyle.com'
 
 export async function generateStaticParams() {
-  const enWorks = getWorks('en')
+  // Glimword has its own static route (works/glimword) with LP and legal pages
+  const enWorks = getWorks('en').filter((work) => work.slug !== 'glimword')
   return enWorks.map((work) => ({ slug: work.slug }))
 }
 
