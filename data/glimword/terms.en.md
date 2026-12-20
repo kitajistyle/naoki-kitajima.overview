@@ -60,7 +60,7 @@ You must not, in using the Service:
 
 1. Intellectual property rights in the App — including the program, design, and the character "Glim" — belong to us or the respective rights holders.
 2. You are granted only a non-exclusive, non-transferable right to use the App personally in accordance with these Terms.
-3. The bundled word data includes data provided under third-party licenses (CC BY-SA 4.0, CC BY 4.0, CC BY-SA 3.0, CC0, MIT, Apache-2.0, and others). Sources and licenses are listed in the repository's THIRD_PARTY_NOTICES.md and in the App under "Settings → Licenses". Those licenses apply to the respective data.
+3. The bundled word data includes data provided under third-party licenses (CC BY-SA 4.0, CC BY 4.0, CC BY 2.0 FR, CC0, MIT, Apache-2.0, and others). Sources and licenses are listed in the repository's THIRD_PARTY_NOTICES.md and in the App under "Settings → Licenses". Those licenses apply to the respective data.
 
 ## 8. Changes, suspension, and termination of the Service
 
@@ -84,11 +84,12 @@ We may change these Terms with notice in the App or on the web, proportionate to
 ## 12. Governing law and jurisdiction
 
 1. These Terms are governed by the laws of Japan.
-2. Disputes arising from the Service are subject to the exclusive jurisdiction of the district court having jurisdiction over [our location] (to be filled).
+2. Disputes arising from the Service are subject to the exclusive jurisdiction of the district court having jurisdiction over our address.
 
 ## 13. Contact
 
 - Operator: kitajistyle
+- Address: will be disclosed without delay upon a legitimate request
 - Contact: [contact@kitajistyle.com](mailto:contact@kitajistyle.com)
 - Public URL: <https://kitajistyle.com/en/works/glimword/terms>
 

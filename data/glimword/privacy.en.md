@@ -94,5 +94,6 @@ If we change this policy, we will post the update on this page and in the App. F
 For questions about this policy, or to request deletion of information tied to your anonymous RevenueCat ID:
 
 - Operator: kitajistyle
+- Address: will be disclosed without delay upon a legitimate request
 - Contact: [contact@kitajistyle.com](mailto:contact@kitajistyle.com)
 - Public URL: <https://kitajistyle.com/en/works/glimword/privacy>

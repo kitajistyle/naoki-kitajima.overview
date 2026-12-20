@@ -94,5 +94,6 @@ yori-dict: <https://github.com/YoriJP/yori-dict>
 本ポリシーに関するお問い合わせ、および RevenueCat が保持する匿名 ID に紐づく情報の削除依頼は、以下までお願いします。
 
 - 運営者: kitajistyle
+- 所在地: お問い合わせいただければ、正当な理由がある場合に遅滞なく開示いたします
 - 連絡先: [contact@kitajistyle.com](mailto:contact@kitajistyle.com)
 - 公開 URL: <https://kitajistyle.com/ja/works/glimword/privacy>
