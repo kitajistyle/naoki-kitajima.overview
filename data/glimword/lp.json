@@ -48,12 +48,12 @@
       "Alternate app icons"
     ],
     "plans": [
-      { "name": "Monthly", "price": "¥480 / month", "note": "" },
-      { "name": "Yearly", "price": "¥2,400 / year", "note": "Includes a 7-day free trial" }
+      { "name": "Monthly", "price": "¥480 / month", "note": "First 2 weeks free" },
+      { "name": "Yearly", "price": "¥2,400 / year", "note": "First 2 weeks free" }
     ],
     "priceNote": "Prices include tax. The price shown on the purchase screen in the app prevails.",
     "subscriptionTerms": [
-      "The 7-day free trial is available on the yearly plan only. Unless you cancel at least 24 hours before the trial ends, your Apple Account is charged ¥2,400 for the first year when the trial ends.",
+      "Both the monthly and yearly plans start with a 2-week (14-day) free trial, for first-time subscribers only and once per person. When the free trial ends, your subscription automatically renews at the price of the plan you chose. If you cancel at least 24 hours before the trial ends, you will not be charged.",
       "Payment is charged to your Apple Account at confirmation of purchase.",
       "Subscriptions renew automatically unless auto-renew is turned off at least 24 hours before the end of the current period. Your account is charged for renewal within 24 hours before the end of the current period.",
       "To cancel, open Settings on your iPhone → [your name] → Subscriptions → Glimword, and tap Cancel Subscription. You can cancel at any time; Pro stays available until the end of the current period. Deleting the app does not cancel your subscription.",
@@ -112,12 +112,12 @@
       "アプリアイコンの変更"
     ],
     "plans": [
-      { "name": "月額プラン", "price": "¥480 / 月", "note": "" },
-      { "name": "年額プラン", "price": "¥2,400 / 年", "note": "7日間の無料トライアル付き" }
+      { "name": "月額プラン", "price": "¥480 / 月", "note": "最初の2週間無料" },
+      { "name": "年額プラン", "price": "¥2,400 / 年", "note": "最初の2週間無料" }
     ],
     "priceNote": "価格は税込です。購入手続き画面に表示される価格が優先されます。",
     "subscriptionTerms": [
-      "7日間の無料トライアルは年額プランのみです。トライアル終了の24時間前までに解約しない場合、トライアル終了時に Apple アカウントへ初年度分の ¥2,400 が請求されます。",
+      "月額プラン・年額プランとも、最初の2週間（14日間）は無料でお試しいただけます（初めての方のみ・お一人様1回限り）。無料期間が終わると、選んだプランの料金で自動的に更新されます。無料期間終了の24時間前までに解約すれば、料金はかかりません。",
       "料金は購入の確定時に Apple アカウントに請求されます。",
       "サブスクリプションは自動更新です。現在の期間が終わる24時間前までに自動更新をオフにしない限り自動的に更新され、期間終了前の24時間以内に更新分の料金が請求されます。",
       "解約は、iPhone の「設定」→［ユーザー名］→「サブスクリプション」→「Glimword」から「サブスクリプションをキャンセルする」を選んでください。解約はいつでもでき、現在の期間の終わりまで Pro を使えます。アプリを削除しても解約にはなりません。",
