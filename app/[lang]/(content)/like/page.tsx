@@ -10,11 +10,11 @@ export async function generateMetadata({ params }: PageProps<'/[lang]/like'>): P
   return {
     title: isJa ? '好きなこと' : 'Like',
     description: isJa
-      ? 'きたじー（KITAJI）の好きなこと。Bboy / ブレイクダンス、コーヒー・バリスタ。'
-      : 'Things Kitaji (きたじー) loves — Bboy / Breakdancing, Coffee & Barista.',
+      ? 'きたじー（KITAJI）の好きなこと。Bboy / ブレイクダンス。ジャムやイベント、サイファーに集まるダンスコミュニティについて。'
+      : 'Things Kitaji (きたじー) loves — Bboy / Breakdancing, and the dance community that gathers at jams, events and cyphers.',
     keywords: isJa
-      ? ['きたじー', 'KITAJI', 'Bboy', 'ブレイクダンス', 'コーヒー', 'バリスタ']
-      : ['Kitaji', 'KITAJI', 'Bboy', 'Breakdancing', 'Coffee', 'Barista'],
+      ? ['きたじー', 'KITAJI', 'Bboy', 'ブレイクダンス', 'ブレイキン', 'ストリートダンス']
+      : ['Kitaji', 'KITAJI', 'Bboy', 'Breakdancing', 'Breaking', 'Street dance'],
     alternates: {
       canonical: `/${lang}/like`,
       languages: { en: '/en/like', ja: '/ja/like', 'x-default': '/en/like' },

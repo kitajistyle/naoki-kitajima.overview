@@ -93,12 +93,6 @@ export const getGlimwordLegalHtml = cache((locale: Locale, doc: GlimwordLegalDoc
   return marked.parse(fs.readFileSync(fullPath, 'utf8')) as string
 })
 
-export type BodyBlock =
-  | { type: 'p'; text: string }
-  | { type: 'h2'; text: string }
-  | { type: 'code'; text: string }
-  | { type: 'ul'; items: string[] }
-
 export type BlogPost = {
   slug: string
   date: string

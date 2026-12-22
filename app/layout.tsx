@@ -28,7 +28,7 @@ export const metadata: Metadata = {
     title: 'きたじー | KITAJI',
     description: 'Portfolio of Kitaji (きたじー / KITAJI) — Software Engineer / SRE based in Japan.',
     images: ['/icon.jpg'],
-    creator: '@kitajistyle',
+    creator: '@kitajistyIe',
   },
 };
 

@@ -9,7 +9,6 @@
   },
   "home": {
     "role": "Software Engineer / SRE",
-    "tagline": "I live doing what I love.",
     "hero_lines": [
       "Shaping what I love",
       "into something",
@@ -28,16 +27,14 @@
   "about": {
     "skills": "Skills",
     "career": "Career",
-    "interests": "Interests",
-    "links": "Links"
+    "interests": "Interests"
   },
   "like": {
     "heading": "What I Love",
     "bboy_title": "Bboying",
     "bboy_paragraphs": [
       "I started bboying in a college dance circle. I love dancing, but watching jams and events is just as fun. The breakdancing community has a warmth unlike anything else — newcomers are naturally welcomed into the circle. That's the vibe I keep coming back to."
-    ],
-    "cypher_label": "Cypher"
+    ]
   },
   "contact": {
     "lead": "Feel free to reach out on any of these platforms."
