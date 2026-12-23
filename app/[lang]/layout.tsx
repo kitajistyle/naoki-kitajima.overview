@@ -4,6 +4,8 @@ import { hasLocale, getDictionary } from './dictionaries'
 import { Header } from '../components/ui/Header'
 import { Footer } from '../components/ui/Footer'
 import { FooterGate } from '../components/ui/FooterGate'
+import { SwarmPrepaint } from '../components/ui/SwarmPrepaint'
+import { CursorSwarm } from '../components/ui/CursorSwarm'
 import { getProfile } from '../../lib/data'
 
 const geistSans = Geist({ variable: '--font-geist-sans', subsets: ['latin'] })
@@ -32,8 +34,15 @@ export default async function LocaleLayout({
   ]
 
   return (
-    <html lang={lang} className={`${geistSans.variable} ${geistMono.variable} h-full antialiased`}>
+    // data-swarm is set by SwarmPrepaint before hydration, hence suppressHydrationWarning.
+    // While it is "pending" the page is hidden until the cursor swarm takes over.
+    <html
+      lang={lang}
+      suppressHydrationWarning
+      className={`${geistSans.variable} ${geistMono.variable} h-full antialiased [&[data-swarm=pending]_body>header]:opacity-0 [&[data-swarm=pending]_footer]:opacity-0 [&[data-swarm=pending]_main]:opacity-0`}
+    >
       <body className="min-h-full flex flex-col tracking-[0.02em]">
+        <SwarmPrepaint />
         <Header lang={lang} navItems={navItems} socialLinks={socialLinks} />
         <div className="flex-1 flex flex-col">
           {children}
@@ -41,6 +50,7 @@ export default async function LocaleLayout({
         <FooterGate>
           <Footer lang={lang} navItems={navItems} socialLinks={socialLinks} />
         </FooterGate>
+        <CursorSwarm />
       </body>
     </html>
   )
